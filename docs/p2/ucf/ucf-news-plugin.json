@@ -26,6 +26,32 @@
                     "source": "https://github.com/UCF/UCF-News-Plugin/tree/v3.0.2",
                     "issues": "https://github.com/UCF/UCF-News-Plugin/issues"
                 }
+            },
+            {
+                "name": "ucf/ucf-news-plugin",
+                "version": "v4.0.0",
+                "version_normalized": "4.0.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/UCF/UCF-News-Plugin.git",
+                    "reference": "f69c1baf60858c78ce4a38f8fc66bfcd2d8906a1"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/UCF/UCF-News-Plugin/zipball/f69c1baf60858c78ce4a38f8fc66bfcd2d8906a1",
+                    "reference": "f69c1baf60858c78ce4a38f8fc66bfcd2d8906a1",
+                    "shasum": ""
+                },
+                "require": {
+                    "composer/installers": "~1.0"
+                },
+                "time": "2026-10-20T13:39:51+00:00",
+                "type": "wordpress-plugin",
+                "description": "Provides a shortcode, widget, and functions for displaying UCF news.",
+                "support": {
+                    "source": "https://github.com/UCF/UCF-News-Plugin/tree/v4.0.0",
+                    "issues": "https://github.com/UCF/UCF-News-Plugin/issues"
+                }
             }
         ]
     }
