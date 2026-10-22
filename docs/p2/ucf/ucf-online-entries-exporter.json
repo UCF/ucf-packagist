@@ -26,6 +26,32 @@
                     "source": "https://github.com/UCF/UCF-Online-Entries-Exporter/tree/v1.0.3",
                     "issues": "https://github.com/UCF/UCF-Online-Entries-Exporter/issues"
                 }
+            },
+            {
+                "name": "ucf/ucf-online-entries-exporter",
+                "version": "v1.1.0",
+                "version_normalized": "1.1.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/UCF/UCF-Online-Entries-Exporter.git",
+                    "reference": "d36def800b6ef03946e5ba238dee452f7f4b1848"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/UCF/UCF-Online-Entries-Exporter/zipball/d36def800b6ef03946e5ba238dee452f7f4b1848",
+                    "reference": "d36def800b6ef03946e5ba238dee452f7f4b1848",
+                    "shasum": ""
+                },
+                "require": {
+                    "composer/installers": "~1.0"
+                },
+                "time": "2026-10-22T18:12:43+00:00",
+                "type": "wordpress-plugin",
+                "description": "Provides a WP CLI command for exporting gravity form entries to an external MySQL database.",
+                "support": {
+                    "source": "https://github.com/UCF/UCF-Online-Entries-Exporter/tree/v1.1.0",
+                    "issues": "https://github.com/UCF/UCF-Online-Entries-Exporter/issues"
+                }
             }
         ]
     }
