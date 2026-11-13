@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-02-26T20:29:38+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for UCF's college websites, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Colleges-Theme/tree/dependabot/npm_and_yarn/axios-and-browser-sync--removed",
                     "issues": "https://github.com/UCF/Colleges-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/colleges-theme",
@@ -47,13 +47,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-02-26T20:30:10+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for UCF's college websites, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Colleges-Theme/tree/dependabot/npm_and_yarn/babel/traverse-and-babel-eslint-7.23.9",
                     "issues": "https://github.com/UCF/Colleges-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/colleges-theme",
@@ -74,13 +74,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-05-30T20:16:58+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for UCF's college websites, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Colleges-Theme/tree/develop",
                     "issues": "https://github.com/UCF/Colleges-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/colleges-theme",
@@ -101,14 +101,14 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-02-27T15:10:48+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "default-branch": true,
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for UCF's college websites, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Colleges-Theme/tree/v1.4.2",
                     "issues": "https://github.com/UCF/Colleges-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

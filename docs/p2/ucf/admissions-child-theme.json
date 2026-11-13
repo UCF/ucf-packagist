@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-21T20:13:22+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for the Undergraduate Admissions website.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Admissions-Child-Theme/tree/v1.0.6",
                     "issues": "https://github.com/UCF/Admissions-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/admissions-child-theme",
@@ -47,13 +47,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-08-13T14:58:05+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for the Undergraduate Admissions website.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Admissions-Child-Theme/tree/v1.1.0",
                     "issues": "https://github.com/UCF/Admissions-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-08-28T17:55:37+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Feature and utility plugin for the UCF Today website.",
                 "support": {
                     "source": "https://github.com/UCF/Today-Utilities/tree/develop",
                     "issues": "https://github.com/UCF/Today-Utilities/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/today-utilities",
@@ -47,13 +47,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-03-17T17:24:26+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Feature and utility plugin for the UCF Today website.",
                 "support": {
                     "source": "https://github.com/UCF/Today-Utilities/tree/hf-Preview-GMUCF-Email",
                     "issues": "https://github.com/UCF/Today-Utilities/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/today-utilities",
@@ -74,14 +74,14 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-03-27T13:22:32+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "description": "Feature and utility plugin for the UCF Today website.",
                 "support": {
                     "source": "https://github.com/UCF/Today-Utilities/tree/v1.5.1",
                     "issues": "https://github.com/UCF/Today-Utilities/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

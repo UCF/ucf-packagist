@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-22T14:17:27+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides a custom post type, shortcode and functions for displaying Spotlights.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-Spotlights-Plugin/tree/v2.1.1",
                     "issues": "https://github.com/UCF/UCF-Spotlights-Plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-spotlights-plugin",
@@ -47,13 +47,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-01-20T19:02:17+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides a custom post type, shortcode and functions for displaying Spotlights.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-Spotlights-Plugin/tree/v2.1.2",
                     "issues": "https://github.com/UCF/UCF-Spotlights-Plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

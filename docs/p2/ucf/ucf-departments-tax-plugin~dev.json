@@ -20,14 +20,14 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-22T13:27:28+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "description": "Provides a taxonomy for describing departments",
                 "support": {
                     "source": "https://github.com/UCF/UCF-Departments-Tax-Plugin/tree/v1.1.1",
                     "issues": "https://github.com/UCF/UCF-Departments-Tax-Plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

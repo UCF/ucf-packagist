@@ -20,14 +20,14 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-22T14:47:53+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "description": "The UCF Research Project Plugin provides a custom post type and fields to describe areas of research being conducted at UCF.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-Research-Project-Plugin/tree/v1.0.1",
                     "issues": "https://github.com/UCF/UCF-Research-Project-Plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

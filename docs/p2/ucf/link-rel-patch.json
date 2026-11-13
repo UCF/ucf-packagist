@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-21T20:40:05+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Removes the noreferrer rel value that is added to links set to open in a new tab on post update or publish.",
                 "support": {
                     "source": "https://github.com/UCF/Link-Rel-Patch/tree/v1.0.1",
                     "issues": "https://github.com/UCF/Link-Rel-Patch/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

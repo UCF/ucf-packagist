@@ -20,14 +20,14 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-09-15T18:56:04+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "description": "Provides a custom post type, taxonomies and other utilities for describing UCF degree programs.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-Degree-CPT-Plugin/tree/v3.4.0",
                     "issues": "https://github.com/UCF/UCF-Degree-CPT-Plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-degree-cpt-plugin",
@@ -48,13 +48,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-09-05T16:58:13+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides a custom post type, taxonomies and other utilities for describing UCF degree programs.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-Degree-CPT-Plugin/tree/rc-v3.4.0",
                     "issues": "https://github.com/UCF/UCF-Degree-CPT-Plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

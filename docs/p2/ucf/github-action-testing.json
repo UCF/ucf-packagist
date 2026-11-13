@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-05-03T17:37:15+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "This plugin has no functionality and is only used for github action testing.",
                 "support": {
                     "source": "https://github.com/UCF/github-action-testing/tree/v1.0.1",
                     "issues": "https://github.com/UCF/github-action-testing/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/github-action-testing",
@@ -47,13 +47,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-05-03T17:37:15+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "This plugin has no functionality and is only used for github action testing.",
                 "support": {
                     "source": "https://github.com/UCF/github-action-testing/tree/v1.0.1",
                     "issues": "https://github.com/UCF/github-action-testing/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/github-action-testing",
@@ -74,13 +74,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-05-02T16:04:32+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "This plugin has no functionality and is only used for github action testing.",
                 "support": {
                     "source": "https://github.com/UCF/github-action-testing/tree/v1.0.2",
                     "issues": "https://github.com/UCF/github-action-testing/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/github-action-testing",
@@ -101,13 +101,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-08-19T19:47:51+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "This plugin has no functionality and is only used for github action testing.",
                 "support": {
                     "source": "https://github.com/UCF/github-action-testing/tree/v1.0.3",
                     "issues": "https://github.com/UCF/github-action-testing/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

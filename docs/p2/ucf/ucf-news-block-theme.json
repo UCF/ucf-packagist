@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-07-07T18:25:57+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Build pipeline for UCF Today Block Theme styles.",
                 "support": {
                     "source": "https://github.com/UCF/ucf-news-block-theme/tree/1.0.0-alpha.1",
                     "issues": "https://github.com/UCF/ucf-news-block-theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-news-block-theme",
@@ -47,13 +47,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-07-09T15:19:14+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Build pipeline for UCF Today Block Theme styles.",
                 "support": {
                     "source": "https://github.com/UCF/ucf-news-block-theme/tree/1.0.0-alpha.2",
                     "issues": "https://github.com/UCF/ucf-news-block-theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-22T13:40:42+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides a custom post type for describing FAQs and creates supporting shortcodes. This plugin supports the UCF Athena Framework",
                 "support": {
                     "source": "https://github.com/UCF/UCF-FAQ-CPT/tree/dependabot/npm_and_yarn/minimatch-3.0.8",
                     "issues": "https://github.com/UCF/UCF-FAQ-CPT/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-faq-cpt",
@@ -47,13 +47,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-22T13:40:55+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides a custom post type for describing FAQs and creates supporting shortcodes. This plugin supports the UCF Athena Framework",
                 "support": {
                     "source": "https://github.com/UCF/UCF-FAQ-CPT/tree/dependabot/npm_and_yarn/qs-and-browser-sync-6.11.1",
                     "issues": "https://github.com/UCF/UCF-FAQ-CPT/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-faq-cpt",
@@ -74,13 +74,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-22T13:40:54+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides a custom post type for describing FAQs and creates supporting shortcodes. This plugin supports the UCF Athena Framework",
                 "support": {
                     "source": "https://github.com/UCF/UCF-FAQ-CPT/tree/dependabot/npm_and_yarn/ua-parser-js-and-browser-sync-1.0.34",
                     "issues": "https://github.com/UCF/UCF-FAQ-CPT/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-faq-cpt",
@@ -101,13 +101,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-08-13T17:05:59+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides a custom post type for describing FAQs and creates supporting shortcodes. This plugin supports the UCF Athena Framework",
                 "support": {
                     "source": "https://github.com/UCF/UCF-FAQ-CPT/tree/develop",
                     "issues": "https://github.com/UCF/UCF-FAQ-CPT/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-faq-cpt",
@@ -128,14 +128,14 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-08-13T17:05:47+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "description": "Provides a custom post type for describing FAQs and creates supporting shortcodes. This plugin supports the UCF Athena Framework",
                 "support": {
                     "source": "https://github.com/UCF/UCF-FAQ-CPT/tree/v2.2.1",
                     "issues": "https://github.com/UCF/UCF-FAQ-CPT/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-21T20:03:39+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "WordPress theme built off of UCF's Generic theme.",
                 "support": {
                     "source": "https://github.com/UCF/Site-Selector-Theme/tree/v1.0.16",
                     "issues": "https://github.com/UCF/Site-Selector-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/site-selector-theme",
@@ -47,13 +47,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-06-28T17:17:12+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "WordPress theme built off of UCF's Generic theme.",
                 "support": {
                     "source": "https://github.com/UCF/Site-Selector-Theme/tree/v1.0.17",
                     "issues": "https://github.com/UCF/Site-Selector-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/site-selector-theme",
@@ -74,13 +74,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-03-18T17:49:31+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "WordPress theme built off of UCF's Generic theme.",
                 "support": {
                     "source": "https://github.com/UCF/Site-Selector-Theme/tree/v1.0.18",
                     "issues": "https://github.com/UCF/Site-Selector-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/site-selector-theme",
@@ -101,13 +101,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-03-18T19:18:51+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "WordPress theme built off of UCF's Generic theme.",
                 "support": {
                     "source": "https://github.com/UCF/Site-Selector-Theme/tree/v1.0.19",
                     "issues": "https://github.com/UCF/Site-Selector-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/site-selector-theme",
@@ -128,13 +128,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-08-21T18:52:05+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "WordPress theme built off of UCF's Generic theme.",
                 "support": {
                     "source": "https://github.com/UCF/Site-Selector-Theme/tree/v1.1.0",
                     "issues": "https://github.com/UCF/Site-Selector-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/site-selector-theme",
@@ -155,13 +155,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-08-21T19:26:43+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "WordPress theme built off of UCF's Generic theme.",
                 "support": {
                     "source": "https://github.com/UCF/Site-Selector-Theme/tree/v1.1.1",
                     "issues": "https://github.com/UCF/Site-Selector-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/site-selector-theme",
@@ -182,13 +182,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-08-22T13:50:39+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "WordPress theme built off of UCF's Generic theme.",
                 "support": {
                     "source": "https://github.com/UCF/Site-Selector-Theme/tree/v1.1.2",
                     "issues": "https://github.com/UCF/Site-Selector-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/site-selector-theme",
@@ -209,13 +209,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-09-03T20:45:52+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "WordPress theme built off of UCF's Generic theme.",
                 "support": {
                     "source": "https://github.com/UCF/Site-Selector-Theme/tree/v1.1.3",
                     "issues": "https://github.com/UCF/Site-Selector-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

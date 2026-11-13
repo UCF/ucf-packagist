@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-05-16T19:29:49+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "WordPress plugin that provides lazyloading features for videos.",
                 "support": {
                     "source": "https://github.com/UCF/ucf-lazyload-video-plugin/tree/v0.1.0-alpha",
                     "issues": "https://github.com/UCF/ucf-lazyload-video-plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-lazyload-video-plugin",
@@ -47,13 +47,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-05-19T15:50:05+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "WordPress plugin that provides lazyloading features for videos.",
                 "support": {
                     "source": "https://github.com/UCF/ucf-lazyload-video-plugin/tree/v0.1.1",
                     "issues": "https://github.com/UCF/ucf-lazyload-video-plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-lazyload-video-plugin",
@@ -74,13 +74,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-06-03T19:38:16+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "WordPress plugin that provides lazyloading features for videos.",
                 "support": {
                     "source": "https://github.com/UCF/ucf-lazyload-video-plugin/tree/v0.1.2",
                     "issues": "https://github.com/UCF/ucf-lazyload-video-plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-lazyload-video-plugin",
@@ -101,13 +101,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-08-21T17:02:24+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "WordPress plugin that provides lazyloading features for videos.",
                 "support": {
                     "source": "https://github.com/UCF/ucf-lazyload-video-plugin/tree/v1.0.0",
                     "issues": "https://github.com/UCF/ucf-lazyload-video-plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

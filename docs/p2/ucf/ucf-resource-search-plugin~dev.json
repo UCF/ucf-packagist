@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-22T14:07:28+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides a custom post type, shortcode, functions, and default styles for displaying a resource search input and list of resources.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-Resource-Search-Plugin/tree/dependabot/npm_and_yarn/minimatch-3.0.8",
                     "issues": "https://github.com/UCF/UCF-Resource-Search-Plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-resource-search-plugin",
@@ -47,13 +47,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-22T14:08:29+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides a custom post type, shortcode, functions, and default styles for displaying a resource search input and list of resources.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-Resource-Search-Plugin/tree/dependabot/npm_and_yarn/qs-and-browser-sync-6.11.1",
                     "issues": "https://github.com/UCF/UCF-Resource-Search-Plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-resource-search-plugin",
@@ -74,13 +74,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-22T14:07:47+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides a custom post type, shortcode, functions, and default styles for displaying a resource search input and list of resources.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-Resource-Search-Plugin/tree/dependabot/npm_and_yarn/ua-parser-js-and-browser-sync-1.0.34",
                     "issues": "https://github.com/UCF/UCF-Resource-Search-Plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-resource-search-plugin",
@@ -101,14 +101,14 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-22T14:04:46+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "description": "Provides a custom post type, shortcode, functions, and default styles for displaying a resource search input and list of resources.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-Resource-Search-Plugin/tree/v1.0.9",
                     "issues": "https://github.com/UCF/UCF-Resource-Search-Plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-22T14:21:09+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Updates the administrator and editors roles on a multisite to allow the 'unfiltered_html' capability.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-Update-Roles/tree/v1.0.1",
                     "issues": "https://github.com/UCF/UCF-Update-Roles/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

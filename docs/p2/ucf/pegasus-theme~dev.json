@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-03-01T21:27:07+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Wordpress theme for Pegasus Magazine.  Built off of UCF's Generic Theme.",
                 "support": {
                     "source": "https://github.com/UCF/Pegasus-Theme/tree/develop",
                     "issues": "https://github.com/UCF/Pegasus-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/pegasus-theme",
@@ -47,13 +47,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-04-05T17:54:40+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Wordpress theme for Pegasus Magazine.  Built off of UCF's Generic Theme.",
                 "support": {
                     "source": "https://github.com/UCF/Pegasus-Theme/tree/hf-semantic-headings",
                     "issues": "https://github.com/UCF/Pegasus-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/pegasus-theme",
@@ -74,14 +74,14 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-01-20T18:55:04+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "default-branch": true,
                 "type": "wordpress-theme",
                 "description": "Wordpress theme for Pegasus Magazine.  Built off of UCF's Generic Theme.",
                 "support": {
                     "source": "https://github.com/UCF/Pegasus-Theme/tree/v6.5.1",
                     "issues": "https://github.com/UCF/Pegasus-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-22T14:22:56+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Plugin that provides a series of tools for developers to properly enqueue descriptive text tracks for videos (vtt files) for their videos.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-Video-VTT/tree/v0.1.1",
                     "issues": "https://github.com/UCF/UCF-Video-VTT/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

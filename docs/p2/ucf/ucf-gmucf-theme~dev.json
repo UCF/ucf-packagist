@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-03-25T16:22:17+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "This theme is used to generate the email content for the UCF Today and UCF Events emails sent out each week via Postmaster, and can also be used for managing other custom emails (with additional plugins).",
                 "support": {
                     "source": "https://github.com/UCF/UCF-GMUCF-Theme/tree/develop",
                     "issues": "https://github.com/UCF/UCF-GMUCF-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-gmucf-theme",
@@ -47,14 +47,14 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-10-02T17:41:46+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "default-branch": true,
                 "type": "wordpress-theme",
                 "description": "This theme is used to generate the email content for the UCF Today and UCF Events emails sent out each week via Postmaster, and can also be used for managing other custom emails (with additional plugins).",
                 "support": {
                     "source": "https://github.com/UCF/UCF-GMUCF-Theme/tree/v3.4.6",
                     "issues": "https://github.com/UCF/UCF-GMUCF-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-22T14:19:16+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides an import script for importing tuition data for degrees, as well as a shortcode for displaying tuition and fees data.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-Tuition-Fees-Plugin/tree/v2.1.4",
                     "issues": "https://github.com/UCF/UCF-Tuition-Fees-Plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

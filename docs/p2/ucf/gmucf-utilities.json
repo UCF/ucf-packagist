@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-21T20:37:03+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Feature and utility plugin for the GMUCF WordPress site.",
                 "support": {
                     "source": "https://github.com/UCF/GMUCF-Utilities/tree/v1.0.4",
                     "issues": "https://github.com/UCF/GMUCF-Utilities/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

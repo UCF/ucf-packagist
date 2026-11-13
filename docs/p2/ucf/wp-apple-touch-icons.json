@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-22T14:30:33+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides the ability to add a site-wide Apple Touch Icon. This icon will be used as the thumbnail image when a page is bookmarked on an Apple device. Individual page icon can also be set.",
                 "support": {
                     "source": "https://github.com/UCF/WP-Apple-Touch-Icons/tree/v1.0.4",
                     "issues": "https://github.com/UCF/WP-Apple-Touch-Icons/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

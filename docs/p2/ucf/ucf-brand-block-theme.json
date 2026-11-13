@@ -28,6 +28,7 @@
                     "yoast/phpunit-polyfills": "^4.0"
                 },
                 "time": "2026-10-01T14:14:01+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "autoload-dev": {
                     "psr-4": {
@@ -66,8 +67,7 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-brand-block-theme/tree/v1.0.0",
                     "issues": "https://github.com/UCF/ucf-brand-block-theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-brand-block-theme",
@@ -92,6 +92,7 @@
                     "wp-coding-standards/wpcs": "^3.1"
                 },
                 "time": "2026-07-21T14:56:12+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "scripts": {
                     "lint": [
@@ -115,8 +116,7 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-brand-block-theme/tree/v1.0.0-alpha.1",
                     "issues": "https://github.com/UCF/ucf-brand-block-theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-brand-block-theme",
@@ -141,6 +141,7 @@
                     "wp-coding-standards/wpcs": "^3.1"
                 },
                 "time": "2026-08-04T18:23:22+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "scripts": {
                     "lint": [
@@ -164,8 +165,7 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-brand-block-theme/tree/v1.0.0-alpha.2",
                     "issues": "https://github.com/UCF/ucf-brand-block-theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-brand-block-theme",
@@ -190,6 +190,7 @@
                     "wp-coding-standards/wpcs": "^3.1"
                 },
                 "time": "2026-08-05T17:23:25+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "scripts": {
                     "lint": [
@@ -213,8 +214,7 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-brand-block-theme/tree/v1.0.0-alpha.3",
                     "issues": "https://github.com/UCF/ucf-brand-block-theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-brand-block-theme",
@@ -243,6 +243,7 @@
                     "yoast/phpunit-polyfills": "^4.0"
                 },
                 "time": "2026-08-11T14:13:26+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "autoload-dev": {
                     "psr-4": {
@@ -281,8 +282,7 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-brand-block-theme/tree/v1.0.0-alpha.4",
                     "issues": "https://github.com/UCF/ucf-brand-block-theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-brand-block-theme",
@@ -311,6 +311,7 @@
                     "yoast/phpunit-polyfills": "^4.0"
                 },
                 "time": "2026-08-20T15:32:26+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "autoload-dev": {
                     "psr-4": {
@@ -349,8 +350,7 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-brand-block-theme/tree/v1.0.0-alpha.5",
                     "issues": "https://github.com/UCF/ucf-brand-block-theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-brand-block-theme",
@@ -379,6 +379,7 @@
                     "yoast/phpunit-polyfills": "^4.0"
                 },
                 "time": "2026-08-25T13:17:54+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "autoload-dev": {
                     "psr-4": {
@@ -417,8 +418,7 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-brand-block-theme/tree/v1.0.0-alpha.6",
                     "issues": "https://github.com/UCF/ucf-brand-block-theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-brand-block-theme",
@@ -447,6 +447,7 @@
                     "yoast/phpunit-polyfills": "^4.0"
                 },
                 "time": "2026-08-25T20:42:44+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "autoload-dev": {
                     "psr-4": {
@@ -485,8 +486,7 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-brand-block-theme/tree/v1.0.0-alpha.7",
                     "issues": "https://github.com/UCF/ucf-brand-block-theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-brand-block-theme",
@@ -515,6 +515,7 @@
                     "yoast/phpunit-polyfills": "^4.0"
                 },
                 "time": "2026-08-26T20:00:47+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "autoload-dev": {
                     "psr-4": {
@@ -553,8 +554,7 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-brand-block-theme/tree/v1.0.0-beta.1",
                     "issues": "https://github.com/UCF/ucf-brand-block-theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-brand-block-theme",
@@ -583,6 +583,7 @@
                     "yoast/phpunit-polyfills": "^4.0"
                 },
                 "time": "2026-08-28T18:15:26+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "autoload-dev": {
                     "psr-4": {
@@ -621,8 +622,7 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-brand-block-theme/tree/v1.0.0-beta.2",
                     "issues": "https://github.com/UCF/ucf-brand-block-theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-brand-block-theme",
@@ -651,6 +651,7 @@
                     "yoast/phpunit-polyfills": "^4.0"
                 },
                 "time": "2026-08-31T20:19:30+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "autoload-dev": {
                     "psr-4": {
@@ -689,8 +690,7 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-brand-block-theme/tree/v1.0.0-beta.3",
                     "issues": "https://github.com/UCF/ucf-brand-block-theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-brand-block-theme",
@@ -719,6 +719,7 @@
                     "yoast/phpunit-polyfills": "^4.0"
                 },
                 "time": "2026-09-02T19:28:12+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "autoload-dev": {
                     "psr-4": {
@@ -757,8 +758,7 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-brand-block-theme/tree/v1.0.0-beta.4",
                     "issues": "https://github.com/UCF/ucf-brand-block-theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-brand-block-theme",
@@ -787,6 +787,7 @@
                     "yoast/phpunit-polyfills": "^4.0"
                 },
                 "time": "2026-09-03T18:48:15+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "autoload-dev": {
                     "psr-4": {
@@ -825,8 +826,7 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-brand-block-theme/tree/v1.0.0-beta.5",
                     "issues": "https://github.com/UCF/ucf-brand-block-theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-brand-block-theme",
@@ -855,6 +855,7 @@
                     "yoast/phpunit-polyfills": "^4.0"
                 },
                 "time": "2026-09-08T13:37:09+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "autoload-dev": {
                     "psr-4": {
@@ -893,8 +894,7 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-brand-block-theme/tree/v1.0.0-beta.6",
                     "issues": "https://github.com/UCF/ucf-brand-block-theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-brand-block-theme",
@@ -923,6 +923,7 @@
                     "yoast/phpunit-polyfills": "^4.0"
                 },
                 "time": "2026-10-05T14:03:15+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "autoload-dev": {
                     "psr-4": {
@@ -961,8 +962,7 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-brand-block-theme/tree/v1.0.1",
                     "issues": "https://github.com/UCF/ucf-brand-block-theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-brand-block-theme",
@@ -991,6 +991,7 @@
                     "yoast/phpunit-polyfills": "^4.0"
                 },
                 "time": "2026-10-12T19:19:38+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "autoload-dev": {
                     "psr-4": {
@@ -1029,8 +1030,7 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-brand-block-theme/tree/v1.0.2",
                     "issues": "https://github.com/UCF/ucf-brand-block-theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

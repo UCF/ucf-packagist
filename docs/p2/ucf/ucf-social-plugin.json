@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-22T14:13:56+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides a shortcode, functions, and default styles for displaying UCF social assets.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-Social-Plugin/tree/v4.0.1",
                     "issues": "https://github.com/UCF/UCF-Social-Plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-social-plugin",
@@ -47,13 +47,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-10-31T14:00:46+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides a shortcode, functions, and default styles for displaying UCF social assets.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-Social-Plugin/tree/v4.0.2",
                     "issues": "https://github.com/UCF/UCF-Social-Plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-social-plugin",
@@ -74,13 +74,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-10-31T19:04:41+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides a shortcode, functions, and default styles for displaying UCF social assets.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-Social-Plugin/tree/v4.0.3",
                     "issues": "https://github.com/UCF/UCF-Social-Plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/ucf-social-plugin",
@@ -101,13 +101,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-11-01T16:45:11+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides a shortcode, functions, and default styles for displaying UCF social assets.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-Social-Plugin/tree/v4.0.4",
                     "issues": "https://github.com/UCF/UCF-Social-Plugin/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

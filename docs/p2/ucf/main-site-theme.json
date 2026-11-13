@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-21T19:13:53+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.12.2",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -47,13 +47,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-04-13T15:35:09+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.12.3",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -74,13 +74,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-05-16T19:45:37+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.13.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -101,13 +101,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-06-06T18:15:10+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.14.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -128,13 +128,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-06-06T18:28:56+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.14.1",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -155,13 +155,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-06-07T14:10:09+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.14.2",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -182,13 +182,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-06-08T20:40:29+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.14.3",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -209,13 +209,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-06-20T18:53:07+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.15.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -236,13 +236,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-06-26T13:29:49+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.15.1",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -263,13 +263,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-09-08T13:46:19+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.16.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -290,13 +290,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-09-08T19:59:43+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.16.1",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -317,13 +317,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-09-13T17:52:46+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.16.2",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -344,13 +344,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-09-15T18:58:49+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.16.3",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -371,13 +371,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-10-12T20:06:03+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.16.4",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -398,13 +398,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-10-25T15:56:41+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.17.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -425,13 +425,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-10-27T17:57:39+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.17.1",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -452,13 +452,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-11-06T20:21:50+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.18.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -479,13 +479,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-12-12T19:31:44+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.18.1",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -506,13 +506,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-12-15T14:30:58+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.18.2",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -533,13 +533,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-12-15T18:13:04+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.18.3",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -560,13 +560,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-12-15T20:56:55+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.18.4",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -587,13 +587,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-01-24T14:37:57+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.18.5",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -614,13 +614,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-01-30T15:20:28+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.18.6",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -641,13 +641,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-02-22T18:55:06+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.19.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -668,13 +668,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-02-26T15:17:48+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.19.1",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -695,13 +695,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-02-27T15:12:09+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.19.2",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -722,13 +722,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-03-01T18:50:34+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.19.3",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -749,13 +749,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-03-05T16:21:18+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.20.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -776,13 +776,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-03-06T20:45:54+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.21.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -803,13 +803,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-03-27T13:33:12+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.21.1",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -830,13 +830,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-04-22T14:30:55+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.22.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -857,13 +857,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-05-10T19:42:15+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.23.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -884,13 +884,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-05-13T18:28:59+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.23.1",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -911,13 +911,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-05-21T20:50:59+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.23.2",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -938,13 +938,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-05-23T19:07:09+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.23.3",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -965,13 +965,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-07-31T15:06:08+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.24.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -992,13 +992,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-08-05T15:50:14+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.24.1",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1019,13 +1019,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-10-18T13:50:08+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.24.2",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1046,13 +1046,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-11-20T14:43:32+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.24.3",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1073,13 +1073,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-11-25T15:52:17+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.24.4",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1100,13 +1100,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-02-10T19:09:46+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.24.5",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1127,13 +1127,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-02-10T20:21:47+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.24.6",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1154,13 +1154,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-03-28T13:34:03+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.24.7",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1181,13 +1181,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-03-28T20:42:09+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.24.8",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1208,13 +1208,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-04-08T19:56:21+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.24.9",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1235,13 +1235,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-04-30T16:29:15+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.25.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1262,13 +1262,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-06-02T19:39:10+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.25.1",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1289,13 +1289,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-06-16T18:14:17+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.25.2",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1316,13 +1316,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-06-17T13:34:47+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.25.3",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1343,13 +1343,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-06-19T17:45:59+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.25.4",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1370,13 +1370,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-06-19T18:18:43+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.25.5",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1397,13 +1397,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-06-26T19:27:54+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.26.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1424,13 +1424,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-07-09T17:51:37+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.26.1",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1451,13 +1451,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-07-15T15:33:13+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.26.2",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1478,13 +1478,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-07-24T16:57:47+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.26.3",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1505,13 +1505,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-07-25T15:49:39+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.27.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1532,13 +1532,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-08-05T14:00:24+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.28.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1559,13 +1559,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-08-05T17:37:39+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.28.1",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1586,13 +1586,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-08-07T17:33:02+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.29.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1613,13 +1613,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-08-08T13:49:54+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.29.1",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1640,13 +1640,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-08-08T15:28:26+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.29.2",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1667,13 +1667,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-08-11T16:47:54+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.29.3",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1694,13 +1694,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-08-12T13:50:08+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.29.4",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1721,13 +1721,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-08-19T16:20:55+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.29.5",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1748,13 +1748,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-09-04T17:19:47+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.30.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1775,13 +1775,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-09-08T17:25:36+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.31.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1802,13 +1802,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-09-15T17:04:04+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.31.1",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1829,13 +1829,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-10-22T19:27:00+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.32.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1856,13 +1856,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-10-29T17:01:20+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.32.1",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1883,13 +1883,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-01-15T19:33:40+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.32.2",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1910,13 +1910,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-01-27T19:10:07+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.33.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1937,13 +1937,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-02-03T16:06:29+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.33.1",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1964,13 +1964,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-03-04T18:35:10+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.34.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -1991,13 +1991,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-03-06T16:44:21+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.34.1",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -2018,13 +2018,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-03-19T13:46:18+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.34.2",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -2045,13 +2045,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-03-25T17:18:24+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.34.3",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -2072,13 +2072,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-04-06T20:44:10+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.34.4",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -2099,13 +2099,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-04-07T13:38:50+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.34.5",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -2126,13 +2126,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-04-20T15:45:12+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.34.6",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -2153,13 +2153,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-04-23T15:38:59+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.34.7",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -2180,13 +2180,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-05-12T20:44:45+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.34.8",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -2207,13 +2207,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-05-14T17:21:16+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.34.9",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -2234,13 +2234,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-05-29T14:20:25+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.35.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/main-site-theme",
@@ -2261,13 +2261,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-06-05T18:47:08+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A responsive WordPress theme for ucf.edu, built off of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Theme/tree/v3.36.0",
                     "issues": "https://github.com/UCF/Main-Site-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }

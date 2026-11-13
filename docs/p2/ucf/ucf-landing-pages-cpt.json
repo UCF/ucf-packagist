@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-22T13:46:53+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides a custom post type for landing pages.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-Landing-Pages-CPT/tree/v1.0.2",
                     "issues": "https://github.com/UCF/UCF-Landing-Pages-CPT/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             }
         ]
     }
