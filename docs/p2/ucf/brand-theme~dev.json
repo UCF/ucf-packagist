@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Brand-Theme/tree/develop",
                     "issues": "https://github.com/UCF/Brand-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/brand-theme",
@@ -52,7 +53,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Brand-Theme/tree/v1.3.1",
                     "issues": "https://github.com/UCF/Brand-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

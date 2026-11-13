@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Utilities/tree/dependabot/npm_and_yarn/axios-and-browser-sync-0.21.4",
                     "issues": "https://github.com/UCF/Online-Utilities/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/online-utilities",
@@ -51,7 +52,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Utilities/tree/dependabot/npm_and_yarn/chownr-1.1.4",
                     "issues": "https://github.com/UCF/Online-Utilities/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/online-utilities",
@@ -77,7 +79,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Utilities/tree/dependabot/npm_and_yarn/json-schema-and-jsprim-0.4.0",
                     "issues": "https://github.com/UCF/Online-Utilities/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/online-utilities",
@@ -103,7 +106,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Utilities/tree/dependabot/npm_and_yarn/postcss-7.0.39",
                     "issues": "https://github.com/UCF/Online-Utilities/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/online-utilities",
@@ -129,7 +133,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Utilities/tree/dependabot/npm_and_yarn/qs-and-browser-sync-6.11.1",
                     "issues": "https://github.com/UCF/Online-Utilities/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/online-utilities",
@@ -155,7 +160,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Utilities/tree/dependabot/npm_and_yarn/set-value-and-union-value-2.0.1",
                     "issues": "https://github.com/UCF/Online-Utilities/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/online-utilities",
@@ -182,7 +188,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Utilities/tree/v2.2.2",
                     "issues": "https://github.com/UCF/Online-Utilities/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

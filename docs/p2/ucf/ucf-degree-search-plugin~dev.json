@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-Degree-Search-Plugin/tree/develop",
                     "issues": "https://github.com/UCF/UCF-Degree-Search-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-degree-search-plugin",
@@ -52,7 +53,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-Degree-Search-Plugin/tree/v0.10.3",
                     "issues": "https://github.com/UCF/UCF-Degree-Search-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

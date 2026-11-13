@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-WordPress-Theme/tree/dependabot/npm_and_yarn/axios-and-browser-sync--removed",
                     "issues": "https://github.com/UCF/UCF-WordPress-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-wordpress-theme",
@@ -51,7 +52,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-WordPress-Theme/tree/dependabot/npm_and_yarn/follow-redirects-1.15.6",
                     "issues": "https://github.com/UCF/UCF-WordPress-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-wordpress-theme",
@@ -77,7 +79,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-WordPress-Theme/tree/develop",
                     "issues": "https://github.com/UCF/UCF-WordPress-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-wordpress-theme",
@@ -104,7 +107,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-WordPress-Theme/tree/v0.12.0",
                     "issues": "https://github.com/UCF/UCF-WordPress-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

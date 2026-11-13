@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-News-Plugin/tree/architectural-changes",
                     "issues": "https://github.com/UCF/UCF-News-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-news-plugin",
@@ -51,7 +52,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-News-Plugin/tree/dependabot/npm_and_yarn/minimatch-3.1.2",
                     "issues": "https://github.com/UCF/UCF-News-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-news-plugin",
@@ -77,7 +79,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-News-Plugin/tree/dependabot/npm_and_yarn/qs-and-browser-sync-6.11.1",
                     "issues": "https://github.com/UCF/UCF-News-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-news-plugin",
@@ -103,7 +106,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-News-Plugin/tree/dependabot/npm_and_yarn/ua-parser-js-and-browser-sync-1.0.34",
                     "issues": "https://github.com/UCF/UCF-News-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-news-plugin",
@@ -130,7 +134,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-News-Plugin/tree/v4.0.0",
                     "issues": "https://github.com/UCF/UCF-News-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-news-plugin",
@@ -156,7 +161,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-News-Plugin/tree/rc-v4.0.0",
                     "issues": "https://github.com/UCF/UCF-News-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

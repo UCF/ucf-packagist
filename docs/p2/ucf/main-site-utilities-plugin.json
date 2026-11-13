@@ -38,7 +38,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Utilities-Plugin/tree/v1.0.0",
                     "issues": "https://github.com/UCF/Main-Site-Utilities-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/main-site-utilities-plugin",
@@ -64,7 +65,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Utilities-Plugin/tree/v3.0.2",
                     "issues": "https://github.com/UCF/Main-Site-Utilities-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/main-site-utilities-plugin",
@@ -90,7 +92,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Utilities-Plugin/tree/v3.1.0",
                     "issues": "https://github.com/UCF/Main-Site-Utilities-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/main-site-utilities-plugin",
@@ -116,7 +119,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Utilities-Plugin/tree/v3.1.1",
                     "issues": "https://github.com/UCF/Main-Site-Utilities-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/main-site-utilities-plugin",
@@ -142,7 +146,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Utilities-Plugin/tree/v3.2.0",
                     "issues": "https://github.com/UCF/Main-Site-Utilities-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/main-site-utilities-plugin",
@@ -168,7 +173,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Utilities-Plugin/tree/v3.2.1",
                     "issues": "https://github.com/UCF/Main-Site-Utilities-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/main-site-utilities-plugin",
@@ -194,7 +200,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Main-Site-Utilities-Plugin/tree/v3.3.0",
                     "issues": "https://github.com/UCF/Main-Site-Utilities-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

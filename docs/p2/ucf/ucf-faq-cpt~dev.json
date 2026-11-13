@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-FAQ-CPT/tree/dependabot/npm_and_yarn/minimatch-3.0.8",
                     "issues": "https://github.com/UCF/UCF-FAQ-CPT/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-faq-cpt",
@@ -51,7 +52,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-FAQ-CPT/tree/dependabot/npm_and_yarn/qs-and-browser-sync-6.11.1",
                     "issues": "https://github.com/UCF/UCF-FAQ-CPT/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-faq-cpt",
@@ -77,7 +79,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-FAQ-CPT/tree/dependabot/npm_and_yarn/ua-parser-js-and-browser-sync-1.0.34",
                     "issues": "https://github.com/UCF/UCF-FAQ-CPT/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-faq-cpt",
@@ -103,7 +106,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-FAQ-CPT/tree/develop",
                     "issues": "https://github.com/UCF/UCF-FAQ-CPT/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-faq-cpt",
@@ -130,7 +134,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-FAQ-CPT/tree/v2.2.1",
                     "issues": "https://github.com/UCF/UCF-FAQ-CPT/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

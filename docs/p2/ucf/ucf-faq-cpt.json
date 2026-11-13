@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-FAQ-CPT/tree/v2.0.4",
                     "issues": "https://github.com/UCF/UCF-FAQ-CPT/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-faq-cpt",
@@ -51,7 +52,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-FAQ-CPT/tree/v2.1.0",
                     "issues": "https://github.com/UCF/UCF-FAQ-CPT/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-faq-cpt",
@@ -77,7 +79,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-FAQ-CPT/tree/v2.1.1",
                     "issues": "https://github.com/UCF/UCF-FAQ-CPT/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-faq-cpt",
@@ -103,7 +106,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-FAQ-CPT/tree/v2.2.0",
                     "issues": "https://github.com/UCF/UCF-FAQ-CPT/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-faq-cpt",
@@ -129,7 +133,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-FAQ-CPT/tree/v2.2.1",
                     "issues": "https://github.com/UCF/UCF-FAQ-CPT/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

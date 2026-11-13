@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-Social-Plugin/tree/v4.0.1",
                     "issues": "https://github.com/UCF/UCF-Social-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-social-plugin",
@@ -51,7 +52,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-Social-Plugin/tree/v4.0.2",
                     "issues": "https://github.com/UCF/UCF-Social-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-social-plugin",
@@ -77,7 +79,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-Social-Plugin/tree/v4.0.3",
                     "issues": "https://github.com/UCF/UCF-Social-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-social-plugin",
@@ -103,7 +106,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-Social-Plugin/tree/v4.0.4",
                     "issues": "https://github.com/UCF/UCF-Social-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

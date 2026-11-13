@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/main-site-components/tree/light-trail-box",
                     "issues": "https://github.com/UCF/main-site-components/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/main-site-components",
@@ -52,7 +53,8 @@
                 "support": {
                     "source": "https://github.com/UCF/main-site-components/tree/v1.0.0",
                     "issues": "https://github.com/UCF/main-site-components/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

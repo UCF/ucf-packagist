@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-GMUCF-Theme/tree/develop",
                     "issues": "https://github.com/UCF/UCF-GMUCF-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-gmucf-theme",
@@ -52,7 +53,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-GMUCF-Theme/tree/v3.4.6",
                     "issues": "https://github.com/UCF/UCF-GMUCF-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

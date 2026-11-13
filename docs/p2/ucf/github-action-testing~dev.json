@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/github-action-testing/tree/develop",
                     "issues": "https://github.com/UCF/github-action-testing/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/github-action-testing",
@@ -52,7 +53,8 @@
                 "support": {
                     "source": "https://github.com/UCF/github-action-testing/tree/v1.0.3",
                     "issues": "https://github.com/UCF/github-action-testing/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

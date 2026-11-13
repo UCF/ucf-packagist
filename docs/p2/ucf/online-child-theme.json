@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.5.6",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/online-child-theme",
@@ -51,7 +52,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.5.7",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/online-child-theme",
@@ -77,7 +79,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.6.0",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/online-child-theme",
@@ -103,7 +106,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.6.1",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/online-child-theme",
@@ -129,7 +133,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.6.2",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/online-child-theme",
@@ -155,7 +160,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.6.3",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/online-child-theme",
@@ -181,7 +187,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.6.4",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/online-child-theme",
@@ -207,7 +214,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.6.5",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/online-child-theme",
@@ -233,7 +241,35 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.7.0",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
+            },
+            {
+                "name": "ucf/online-child-theme",
+                "version": "v1.7.1",
+                "version_normalized": "1.7.1.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/UCF/Online-Child-Theme.git",
+                    "reference": "10dfa18a93f12377c77c01fe7f81210410767acb"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/UCF/Online-Child-Theme/zipball/10dfa18a93f12377c77c01fe7f81210410767acb",
+                    "reference": "10dfa18a93f12377c77c01fe7f81210410767acb",
+                    "shasum": ""
+                },
+                "require": {
+                    "composer/installers": "~1.0"
+                },
+                "time": "2026-11-13T18:50:03+00:00",
+                "type": "wordpress-theme",
+                "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
+                "support": {
+                    "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.7.1",
+                    "issues": "https://github.com/UCF/Online-Child-Theme/issues"
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-Location-CPT-Plugin/tree/v0.3.4",
                     "issues": "https://github.com/UCF/UCF-Location-CPT-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-location-cpt-plugin",
@@ -51,7 +52,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-Location-CPT-Plugin/tree/v0.3.5",
                     "issues": "https://github.com/UCF/UCF-Location-CPT-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-location-cpt-plugin",
@@ -77,7 +79,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-Location-CPT-Plugin/tree/v0.4.0",
                     "issues": "https://github.com/UCF/UCF-Location-CPT-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

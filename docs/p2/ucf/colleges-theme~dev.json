@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Colleges-Theme/tree/dependabot/npm_and_yarn/axios-and-browser-sync--removed",
                     "issues": "https://github.com/UCF/Colleges-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/colleges-theme",
@@ -51,7 +52,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Colleges-Theme/tree/dependabot/npm_and_yarn/babel/traverse-and-babel-eslint-7.23.9",
                     "issues": "https://github.com/UCF/Colleges-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/colleges-theme",
@@ -77,7 +79,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Colleges-Theme/tree/develop",
                     "issues": "https://github.com/UCF/Colleges-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/colleges-theme",
@@ -104,7 +107,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Colleges-Theme/tree/v1.4.2",
                     "issues": "https://github.com/UCF/Colleges-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

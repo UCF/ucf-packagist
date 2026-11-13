@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-Online-Entries-Exporter/tree/v1.0.3",
                     "issues": "https://github.com/UCF/UCF-Online-Entries-Exporter/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-online-entries-exporter",
@@ -51,7 +52,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-Online-Entries-Exporter/tree/v1.1.0",
                     "issues": "https://github.com/UCF/UCF-Online-Entries-Exporter/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-online-entries-exporter",
@@ -77,7 +79,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-Online-Entries-Exporter/tree/v1.1.1",
                     "issues": "https://github.com/UCF/UCF-Online-Entries-Exporter/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

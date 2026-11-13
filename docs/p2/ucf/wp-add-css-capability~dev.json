@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/wp-add-css-capability/tree/develop",
                     "issues": "https://github.com/UCF/wp-add-css-capability/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/wp-add-css-capability",
@@ -52,7 +53,8 @@
                 "support": {
                     "source": "https://github.com/UCF/wp-add-css-capability/tree/v1.0.1",
                     "issues": "https://github.com/UCF/wp-add-css-capability/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

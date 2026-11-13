@@ -26,7 +26,8 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-lazyload-video-plugin/tree/v1.0.0",
                     "issues": "https://github.com/UCF/ucf-lazyload-video-plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-lazyload-video-plugin",
@@ -52,7 +53,8 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-lazyload-video-plugin/tree/rc-v1.0.0",
                     "issues": "https://github.com/UCF/ucf-lazyload-video-plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-lazyload-video-plugin",
@@ -78,7 +80,8 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-lazyload-video-plugin/tree/workflow-file",
                     "issues": "https://github.com/UCF/ucf-lazyload-video-plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-lazyload-video-plugin",
@@ -104,7 +107,8 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-lazyload-video-plugin/tree/youtube-thumbnail-improvment",
                     "issues": "https://github.com/UCF/ucf-lazyload-video-plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

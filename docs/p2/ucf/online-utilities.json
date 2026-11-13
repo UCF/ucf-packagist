@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Utilities/tree/v2.2.1",
                     "issues": "https://github.com/UCF/Online-Utilities/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/online-utilities",
@@ -51,7 +52,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Utilities/tree/v2.2.2",
                     "issues": "https://github.com/UCF/Online-Utilities/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

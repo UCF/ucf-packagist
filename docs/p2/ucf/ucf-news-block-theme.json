@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-news-block-theme/tree/1.0.0-alpha.1",
                     "issues": "https://github.com/UCF/ucf-news-block-theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-news-block-theme",
@@ -51,7 +52,8 @@
                 "support": {
                     "source": "https://github.com/UCF/ucf-news-block-theme/tree/1.0.0-alpha.2",
                     "issues": "https://github.com/UCF/ucf-news-block-theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

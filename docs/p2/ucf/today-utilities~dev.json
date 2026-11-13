@@ -25,7 +25,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Today-Utilities/tree/develop",
                     "issues": "https://github.com/UCF/Today-Utilities/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/today-utilities",
@@ -51,7 +52,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Today-Utilities/tree/hf-Preview-GMUCF-Email",
                     "issues": "https://github.com/UCF/Today-Utilities/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/today-utilities",
@@ -78,7 +80,8 @@
                 "support": {
                     "source": "https://github.com/UCF/Today-Utilities/tree/v1.5.1",
                     "issues": "https://github.com/UCF/Today-Utilities/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }

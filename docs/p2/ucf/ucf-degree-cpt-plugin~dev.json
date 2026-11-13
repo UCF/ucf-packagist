@@ -26,7 +26,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-Degree-CPT-Plugin/tree/v3.4.0",
                     "issues": "https://github.com/UCF/UCF-Degree-CPT-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-degree-cpt-plugin",
@@ -52,7 +53,8 @@
                 "support": {
                     "source": "https://github.com/UCF/UCF-Degree-CPT-Plugin/tree/rc-v3.4.0",
                     "issues": "https://github.com/UCF/UCF-Degree-CPT-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }
