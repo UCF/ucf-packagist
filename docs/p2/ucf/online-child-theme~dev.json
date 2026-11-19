@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-21T19:59:33+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/dependabot/npm_and_yarn/ansi-regex-5.0.1",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/online-child-theme",
@@ -47,13 +47,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-21T20:00:41+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/dependabot/npm_and_yarn/qs-and-browser-sync-6.11.1",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/online-child-theme",
@@ -74,13 +74,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-21T20:00:02+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/dependabot/npm_and_yarn/ua-parser-js-and-browser-sync-1.0.34",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/online-child-theme",
@@ -101,13 +101,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-06-11T13:25:46+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/develop",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/online-child-theme",
@@ -128,13 +128,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-11-13T16:53:18+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/hf-gravity-forms",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             {
                 "name": "ucf/online-child-theme",
@@ -155,6 +155,7 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-11-13T18:57:23+00:00",
+                "published-time": "2026-11-13T19:11:05+00:00",
                 "type": "wordpress-theme",
                 "license": [
                     "GPL-3.0-or-later"
@@ -163,8 +164,7 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/license-updates",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T19:11:05+00:00"
+                }
             },
             {
                 "name": "ucf/online-child-theme",
@@ -185,6 +185,7 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-11-13T19:09:38+00:00",
+                "published-time": "2026-11-13T19:11:05+00:00",
                 "default-branch": true,
                 "type": "wordpress-theme",
                 "license": [
@@ -194,8 +195,7 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.7.2",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T19:11:05+00:00"
+                }
             }
         ]
     }

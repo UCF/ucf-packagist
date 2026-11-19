@@ -5886,13 +5886,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-21T19:58:21+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.5.6",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             "v1.5.7": {
                 "name": "ucf/online-child-theme",
@@ -5913,13 +5913,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-05-03T13:10:16+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.5.7",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             "v1.6.0": {
                 "name": "ucf/online-child-theme",
@@ -5940,13 +5940,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-03-13T19:53:18+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.6.0",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             "v1.6.1": {
                 "name": "ucf/online-child-theme",
@@ -5967,13 +5967,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-03-26T14:17:03+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.6.1",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             "v1.6.2": {
                 "name": "ucf/online-child-theme",
@@ -5994,13 +5994,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-03-26T15:48:11+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.6.2",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             "v1.6.3": {
                 "name": "ucf/online-child-theme",
@@ -6021,13 +6021,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-12-09T20:09:51+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.6.3",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             "v1.6.4": {
                 "name": "ucf/online-child-theme",
@@ -6048,13 +6048,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-12-09T20:38:51+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.6.4",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             "v1.6.5": {
                 "name": "ucf/online-child-theme",
@@ -6075,13 +6075,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-06-11T13:26:38+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.6.5",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             "v1.7.0": {
                 "name": "ucf/online-child-theme",
@@ -6102,13 +6102,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-11-04T22:00:05+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.7.0",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             "v1.7.1": {
                 "name": "ucf/online-child-theme",
@@ -6129,13 +6129,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-11-13T18:50:03+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.7.1",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             "v1.7.2": {
                 "name": "ucf/online-child-theme",
@@ -6156,6 +6156,7 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-11-13T19:09:38+00:00",
+                "published-time": "2026-11-13T19:11:05+00:00",
                 "type": "wordpress-theme",
                 "license": [
                     "GPL-3.0-or-later"
@@ -6164,8 +6165,7 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.7.2",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T19:11:05+00:00"
+                }
             },
             "dev-dependabot/npm_and_yarn/ansi-regex-5.0.1": {
                 "name": "ucf/online-child-theme",
@@ -6186,13 +6186,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-21T19:59:33+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/dependabot/npm_and_yarn/ansi-regex-5.0.1",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             "dev-dependabot/npm_and_yarn/qs-and-browser-sync-6.11.1": {
                 "name": "ucf/online-child-theme",
@@ -6213,13 +6213,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-21T20:00:41+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/dependabot/npm_and_yarn/qs-and-browser-sync-6.11.1",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             "dev-dependabot/npm_and_yarn/ua-parser-js-and-browser-sync-1.0.34": {
                 "name": "ucf/online-child-theme",
@@ -6240,13 +6240,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-21T20:00:02+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/dependabot/npm_and_yarn/ua-parser-js-and-browser-sync-1.0.34",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             "dev-develop": {
                 "name": "ucf/online-child-theme",
@@ -6267,13 +6267,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-06-11T13:25:46+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/develop",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             "dev-hf-gravity-forms": {
                 "name": "ucf/online-child-theme",
@@ -6294,13 +6294,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-11-13T16:53:18+00:00",
+                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "Child theme of the UCF WordPress Theme for UCF Online v3.  Built with the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/hf-gravity-forms",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T18:52:58+00:00"
+                }
             },
             "dev-license-updates": {
                 "name": "ucf/online-child-theme",
@@ -6321,6 +6321,7 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-11-13T18:57:23+00:00",
+                "published-time": "2026-11-13T19:11:05+00:00",
                 "type": "wordpress-theme",
                 "license": [
                     "GPL-3.0-or-later"
@@ -6329,8 +6330,7 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/license-updates",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T19:11:05+00:00"
+                }
             },
             "dev-master": {
                 "name": "ucf/online-child-theme",
@@ -6351,6 +6351,7 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-11-13T19:09:38+00:00",
+                "published-time": "2026-11-13T19:11:05+00:00",
                 "default-branch": true,
                 "type": "wordpress-theme",
                 "license": [
@@ -6360,8 +6361,7 @@
                 "support": {
                     "source": "https://github.com/UCF/Online-Child-Theme/tree/v1.7.2",
                     "issues": "https://github.com/UCF/Online-Child-Theme/issues"
-                },
-                "published-time": "2026-11-13T19:11:05+00:00"
+                }
             }
         },
         "ucf/online-utilities": {
@@ -11092,13 +11092,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-21T20:09:31+00:00",
-                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "This theme is used to generate the email content for the UCF Today and UCF Events emails sent out each week via Postmaster, and can also be used for managing other custom emails (with additional plugins).",
                 "support": {
                     "source": "https://github.com/UCF/UCF-GMUCF-Theme/tree/v3.4.2",
                     "issues": "https://github.com/UCF/UCF-GMUCF-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             "v3.4.3": {
                 "name": "ucf/ucf-gmucf-theme",
@@ -11119,13 +11119,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-04-17T14:54:55+00:00",
-                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "This theme is used to generate the email content for the UCF Today and UCF Events emails sent out each week via Postmaster, and can also be used for managing other custom emails (with additional plugins).",
                 "support": {
                     "source": "https://github.com/UCF/UCF-GMUCF-Theme/tree/v3.4.3",
                     "issues": "https://github.com/UCF/UCF-GMUCF-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             "v3.4.4": {
                 "name": "ucf/ucf-gmucf-theme",
@@ -11146,13 +11146,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-11-01T14:59:27+00:00",
-                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "This theme is used to generate the email content for the UCF Today and UCF Events emails sent out each week via Postmaster, and can also be used for managing other custom emails (with additional plugins).",
                 "support": {
                     "source": "https://github.com/UCF/UCF-GMUCF-Theme/tree/v3.4.4",
                     "issues": "https://github.com/UCF/UCF-GMUCF-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             "v3.4.5": {
                 "name": "ucf/ucf-gmucf-theme",
@@ -11173,13 +11173,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-09-20T13:13:02+00:00",
-                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "This theme is used to generate the email content for the UCF Today and UCF Events emails sent out each week via Postmaster, and can also be used for managing other custom emails (with additional plugins).",
                 "support": {
                     "source": "https://github.com/UCF/UCF-GMUCF-Theme/tree/v3.4.5",
                     "issues": "https://github.com/UCF/UCF-GMUCF-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             "v3.4.6": {
                 "name": "ucf/ucf-gmucf-theme",
@@ -11200,13 +11200,40 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-10-02T17:41:46+00:00",
-                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "This theme is used to generate the email content for the UCF Today and UCF Events emails sent out each week via Postmaster, and can also be used for managing other custom emails (with additional plugins).",
                 "support": {
                     "source": "https://github.com/UCF/UCF-GMUCF-Theme/tree/v3.4.6",
                     "issues": "https://github.com/UCF/UCF-GMUCF-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
+            },
+            "v3.5.0": {
+                "name": "ucf/ucf-gmucf-theme",
+                "version": "v3.5.0",
+                "version_normalized": "3.5.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/UCF/UCF-GMUCF-Theme.git",
+                    "reference": "617bff85cbc7a03b0b598472ef1135350ecd6bc2"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/UCF/UCF-GMUCF-Theme/zipball/617bff85cbc7a03b0b598472ef1135350ecd6bc2",
+                    "reference": "617bff85cbc7a03b0b598472ef1135350ecd6bc2",
+                    "shasum": ""
+                },
+                "require": {
+                    "composer/installers": "~1.0"
+                },
+                "time": "2026-11-19T18:34:57+00:00",
+                "type": "wordpress-theme",
+                "description": "This theme is used to generate the email content for the UCF Today and UCF Events emails sent out each week via Postmaster, and can also be used for managing other custom emails (with additional plugins).",
+                "support": {
+                    "source": "https://github.com/UCF/UCF-GMUCF-Theme/tree/v3.5.0",
+                    "issues": "https://github.com/UCF/UCF-GMUCF-Theme/issues"
+                },
+                "published-time": "2026-11-19T18:36:07+00:00"
             },
             "dev-develop": {
                 "name": "ucf/ucf-gmucf-theme",
@@ -11227,13 +11254,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-03-25T16:22:17+00:00",
-                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "This theme is used to generate the email content for the UCF Today and UCF Events emails sent out each week via Postmaster, and can also be used for managing other custom emails (with additional plugins).",
                 "support": {
                     "source": "https://github.com/UCF/UCF-GMUCF-Theme/tree/develop",
                     "issues": "https://github.com/UCF/UCF-GMUCF-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             "dev-master": {
                 "name": "ucf/ucf-gmucf-theme",
@@ -11242,26 +11269,53 @@
                 "source": {
                     "type": "git",
                     "url": "https://github.com/UCF/UCF-GMUCF-Theme.git",
-                    "reference": "cbe14f0217c7678c67e47c5b4c45b2aa671c85d2"
+                    "reference": "617bff85cbc7a03b0b598472ef1135350ecd6bc2"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/UCF/UCF-GMUCF-Theme/zipball/cbe14f0217c7678c67e47c5b4c45b2aa671c85d2",
-                    "reference": "cbe14f0217c7678c67e47c5b4c45b2aa671c85d2",
+                    "url": "https://api.github.com/repos/UCF/UCF-GMUCF-Theme/zipball/617bff85cbc7a03b0b598472ef1135350ecd6bc2",
+                    "reference": "617bff85cbc7a03b0b598472ef1135350ecd6bc2",
                     "shasum": ""
                 },
                 "require": {
                     "composer/installers": "~1.0"
                 },
-                "time": "2025-10-02T17:41:46+00:00",
-                "published-time": "2026-11-13T18:52:58+00:00",
+                "time": "2026-11-19T18:34:57+00:00",
                 "default-branch": true,
                 "type": "wordpress-theme",
                 "description": "This theme is used to generate the email content for the UCF Today and UCF Events emails sent out each week via Postmaster, and can also be used for managing other custom emails (with additional plugins).",
                 "support": {
-                    "source": "https://github.com/UCF/UCF-GMUCF-Theme/tree/v3.4.6",
+                    "source": "https://github.com/UCF/UCF-GMUCF-Theme/tree/v3.5.0",
                     "issues": "https://github.com/UCF/UCF-GMUCF-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-19T18:36:07+00:00"
+            },
+            "dev-rc-v3.5.0": {
+                "name": "ucf/ucf-gmucf-theme",
+                "version": "dev-rc-v3.5.0",
+                "version_normalized": "dev-rc-v3.5.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/UCF/UCF-GMUCF-Theme.git",
+                    "reference": "c12d2411b4b84d1e07e47628b458396db8038e36"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/UCF/UCF-GMUCF-Theme/zipball/c12d2411b4b84d1e07e47628b458396db8038e36",
+                    "reference": "c12d2411b4b84d1e07e47628b458396db8038e36",
+                    "shasum": ""
+                },
+                "require": {
+                    "composer/installers": "~1.0"
+                },
+                "time": "2026-11-19T18:17:27+00:00",
+                "type": "wordpress-theme",
+                "description": "This theme is used to generate the email content for the UCF Today and UCF Events emails sent out each week via Postmaster, and can also be used for managing other custom emails (with additional plugins).",
+                "support": {
+                    "source": "https://github.com/UCF/UCF-GMUCF-Theme/tree/rc-v3.5.0",
+                    "issues": "https://github.com/UCF/UCF-GMUCF-Theme/issues"
+                },
+                "published-time": "2026-11-19T18:36:07+00:00"
             }
         },
         "ucf/ucf-header-plugin": {
