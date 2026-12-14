@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-02-26T20:30:27+00:00",
-                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A generic, responsive WordPress theme for UCF websites, built off of the Athena Framework. Suitable as a standalone theme or as a parent theme.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-WordPress-Theme/tree/dependabot/npm_and_yarn/axios-and-browser-sync--removed",
                     "issues": "https://github.com/UCF/UCF-WordPress-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-wordpress-theme",
@@ -47,13 +47,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2024-03-17T00:40:20+00:00",
-                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A generic, responsive WordPress theme for UCF websites, built off of the Athena Framework. Suitable as a standalone theme or as a parent theme.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-WordPress-Theme/tree/dependabot/npm_and_yarn/follow-redirects-1.15.6",
                     "issues": "https://github.com/UCF/UCF-WordPress-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-wordpress-theme",
@@ -74,13 +74,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-06-11T13:30:27+00:00",
-                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-theme",
                 "description": "A generic, responsive WordPress theme for UCF websites, built off of the Athena Framework. Suitable as a standalone theme or as a parent theme.",
                 "support": {
                     "source": "https://github.com/UCF/UCF-WordPress-Theme/tree/develop",
                     "issues": "https://github.com/UCF/UCF-WordPress-Theme/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/ucf-wordpress-theme",
@@ -89,26 +89,56 @@
                 "source": {
                     "type": "git",
                     "url": "https://github.com/UCF/UCF-WordPress-Theme.git",
-                    "reference": "f2dc9fe1abce397b3ab374ee73748fe28788f744"
+                    "reference": "79f63b4aafe4317c3dff612d728e5c5817898411"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/UCF/UCF-WordPress-Theme/zipball/f2dc9fe1abce397b3ab374ee73748fe28788f744",
-                    "reference": "f2dc9fe1abce397b3ab374ee73748fe28788f744",
+                    "url": "https://api.github.com/repos/UCF/UCF-WordPress-Theme/zipball/79f63b4aafe4317c3dff612d728e5c5817898411",
+                    "reference": "79f63b4aafe4317c3dff612d728e5c5817898411",
                     "shasum": ""
                 },
                 "require": {
                     "composer/installers": "~1.0"
                 },
-                "time": "2026-02-19T19:44:59+00:00",
-                "published-time": "2026-11-13T18:52:58+00:00",
+                "time": "2026-12-14T16:41:49+00:00",
                 "default-branch": true,
+                "type": "wordpress-theme",
+                "license": [
+                    "GPL-3.0-or-later"
+                ],
+                "description": "A generic, responsive WordPress theme for UCF websites, built off of the Athena Framework. Suitable as a standalone theme or as a parent theme.",
+                "support": {
+                    "source": "https://github.com/UCF/UCF-WordPress-Theme/tree/v1.0.0-alpha.1",
+                    "issues": "https://github.com/UCF/UCF-WordPress-Theme/issues"
+                },
+                "published-time": "2026-12-14T16:43:52+00:00"
+            },
+            {
+                "name": "ucf/ucf-wordpress-theme",
+                "version": "dev-rc-v1.0.0-alpha.1",
+                "version_normalized": "dev-rc-v1.0.0-alpha.1",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/UCF/UCF-WordPress-Theme.git",
+                    "reference": "5fed8d74bc542aae64619b342b28e6fa765d2715"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/UCF/UCF-WordPress-Theme/zipball/5fed8d74bc542aae64619b342b28e6fa765d2715",
+                    "reference": "5fed8d74bc542aae64619b342b28e6fa765d2715",
+                    "shasum": ""
+                },
+                "require": {
+                    "composer/installers": "~1.0"
+                },
+                "time": "2026-12-14T15:23:08+00:00",
                 "type": "wordpress-theme",
                 "description": "A generic, responsive WordPress theme for UCF websites, built off of the Athena Framework. Suitable as a standalone theme or as a parent theme.",
                 "support": {
-                    "source": "https://github.com/UCF/UCF-WordPress-Theme/tree/v0.12.0",
+                    "source": "https://github.com/UCF/UCF-WordPress-Theme/tree/rc-v1.0.0-alpha.1",
                     "issues": "https://github.com/UCF/UCF-WordPress-Theme/issues"
-                }
+                },
+                "published-time": "2026-12-14T16:43:52+00:00"
             }
         ]
     }
