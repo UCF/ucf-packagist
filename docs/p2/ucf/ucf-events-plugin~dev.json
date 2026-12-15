@@ -8,26 +8,26 @@
                 "source": {
                     "type": "git",
                     "url": "https://github.com/UCF/UCF-Events-Plugin.git",
-                    "reference": "157b406b60914d00230ec067ff9104a95ffc59d4"
+                    "reference": "1ebc12afa41a3893c37c1adf7e93f7313f160ead"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/UCF/UCF-Events-Plugin/zipball/157b406b60914d00230ec067ff9104a95ffc59d4",
-                    "reference": "157b406b60914d00230ec067ff9104a95ffc59d4",
+                    "url": "https://api.github.com/repos/UCF/UCF-Events-Plugin/zipball/1ebc12afa41a3893c37c1adf7e93f7313f160ead",
+                    "reference": "1ebc12afa41a3893c37c1adf7e93f7313f160ead",
                     "shasum": ""
                 },
                 "require": {
                     "composer/installers": "~1.0"
                 },
-                "time": "2023-03-22T13:36:33+00:00",
-                "published-time": "2026-11-13T18:52:58+00:00",
+                "time": "2026-12-15T19:23:10+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "description": "Provides a shortcode, widget, functions, and default styles for displaying UCF events.",
                 "support": {
-                    "source": "https://github.com/UCF/UCF-Events-Plugin/tree/v2.1.6",
+                    "source": "https://github.com/UCF/UCF-Events-Plugin/tree/v2.2.0-beta.1",
                     "issues": "https://github.com/UCF/UCF-Events-Plugin/issues"
-                }
+                },
+                "published-time": "2026-12-15T19:28:21+00:00"
             }
         ]
     }
