@@ -20,13 +20,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-03-21T20:30:17+00:00",
-                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides shortcodes that support the use of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Athena-Shortcodes-Plugin/tree/dependabot/npm_and_yarn/ua-parser-js-and-browser-sync-1.0.34",
                     "issues": "https://github.com/UCF/Athena-Shortcodes-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/athena-shortcodes-plugin",
@@ -47,13 +47,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2025-01-31T20:52:22+00:00",
-                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides shortcodes that support the use of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Athena-Shortcodes-Plugin/tree/develop",
                     "issues": "https://github.com/UCF/Athena-Shortcodes-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/athena-shortcodes-plugin",
@@ -74,13 +74,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2023-04-14T14:25:35+00:00",
-                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides shortcodes that support the use of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Athena-Shortcodes-Plugin/tree/hf-the-content",
                     "issues": "https://github.com/UCF/Athena-Shortcodes-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             },
             {
                 "name": "ucf/athena-shortcodes-plugin",
@@ -89,26 +89,26 @@
                 "source": {
                     "type": "git",
                     "url": "https://github.com/UCF/Athena-Shortcodes-Plugin.git",
-                    "reference": "303fdc70c66b48758e137095be8105ef57031385"
+                    "reference": "589c379c50a726ecc71a48d36bb0ec94b4787d08"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/UCF/Athena-Shortcodes-Plugin/zipball/303fdc70c66b48758e137095be8105ef57031385",
-                    "reference": "303fdc70c66b48758e137095be8105ef57031385",
+                    "url": "https://api.github.com/repos/UCF/Athena-Shortcodes-Plugin/zipball/589c379c50a726ecc71a48d36bb0ec94b4787d08",
+                    "reference": "589c379c50a726ecc71a48d36bb0ec94b4787d08",
                     "shasum": ""
                 },
                 "require": {
                     "composer/installers": "~1.0"
                 },
-                "time": "2026-04-07T16:05:16+00:00",
-                "published-time": "2026-11-13T18:52:58+00:00",
+                "time": "2026-12-17T20:49:20+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "description": "Provides shortcodes that support the use of the Athena Framework.",
                 "support": {
-                    "source": "https://github.com/UCF/Athena-Shortcodes-Plugin/tree/v0.7.12",
+                    "source": "https://github.com/UCF/Athena-Shortcodes-Plugin/tree/v1.0.0-alpha.1",
                     "issues": "https://github.com/UCF/Athena-Shortcodes-Plugin/issues"
-                }
+                },
+                "published-time": "2026-12-17T21:01:03+00:00"
             },
             {
                 "name": "ucf/athena-shortcodes-plugin",
@@ -129,13 +129,13 @@
                     "composer/installers": "~1.0"
                 },
                 "time": "2026-04-07T15:50:04+00:00",
-                "published-time": "2026-11-13T18:52:58+00:00",
                 "type": "wordpress-plugin",
                 "description": "Provides shortcodes that support the use of the Athena Framework.",
                 "support": {
                     "source": "https://github.com/UCF/Athena-Shortcodes-Plugin/tree/rc-v0.7.12",
                     "issues": "https://github.com/UCF/Athena-Shortcodes-Plugin/issues"
-                }
+                },
+                "published-time": "2026-11-13T18:52:58+00:00"
             }
         ]
     }
